@@ -4,7 +4,7 @@ Over the past three decades, digital transformation has been a crucial component
 
 However, just as digital expectations are always evolving, so do the telltale signals that transformational programmers are succeeding. Relevant key performance indicators (KPIs) change to reflect changes in the market and organizational needs, so the KPIs your team used to gauge success the previous year might not be very indicative of where your digital transformation journey is now. 
 
-If you want to know if your digital journey is going in the right direction, you need to be aware of the appropriate KPIs and metrics to monitor. Let us take a closer look at some of the most crucial metrics to track and how to choose the KPIs that are best for your team and journey.  
+If you want to know if your digital journey is going in the right direction, you need to be aware of the appropriate KPIs and metrics to monitor. Using tools like [**free employee monitoring software**](https://www.wanywhere.com/maximizing-productivity/) can help you gather the necessary data efficiently. Let us take a closer look at some of the most crucial metrics to track and how to choose the KPIs that are best for your team and journey.
 
 ## How does digital transformation work? 
 
